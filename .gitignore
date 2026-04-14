@@ -1,0 +1,4 @@
+users.db
+vault/
+__pycache__/
+*.pkl
